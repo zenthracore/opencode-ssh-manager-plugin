@@ -1,0 +1,113 @@
+# ---------------------------------------------------------------------------
+# Only the plugin's own source is tracked. Everything else stays out of git.
+#
+# This is a whitelist: every top-level entry is ignored by default and the
+# plugin's own files are re-included explicitly. The global deny patterns
+# below also apply inside the whitelisted folders, so a stray key, backup or
+# export dropped into gui/, test/ or assets/ is still ignored.
+#
+# NOTE: .gitignore is a safety net, not the gate. The real gate is
+# `npm run check:privacy` (also wired as the pre-commit hook via
+# `git config core.hooksPath .githooks`), and it scans the whole working tree
+# including ignored files. Never run `git add -A`; stage explicit paths and
+# review `git diff --cached` and `git ls-files` before committing.
+# ---------------------------------------------------------------------------
+
+# Ignore everything at the top level by default.
+/*
+
+# Plugin source and docs (whitelist).
+!/.gitignore
+!/.githooks/
+!/assets/
+!/gui/
+!/scripts/
+!/test/
+!/LICENSE
+!/package.json
+!/package-lock.json
+!/README.md
+
+# --- Global deny patterns (apply everywhere, including whitelisted dirs) ---
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Logs and transient files
+*.log
+*.tmp
+
+# Host exports and backups (plaintext or encrypted) — never commit
+ssh-hosts-*.json
+*.encrypted.json
+*.termial
+*.bak
+*.old
+*.backup
+*backup*.json
+backup/
+backups/
+export/
+exports/
+*.export.json
+
+# Credentials and keys — never commit
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+*.asc
+*.gpg
+*.age
+*.kdbx
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+authorized_keys*
+known_hosts*
+.ssh/
+secrets.*
+credentials.*
+
+# Databases
+*.sqlite*
+*.db
+
+# Security-audit artifacts (coverage ledgers, findings, run reports, agent
+# scratch space) — never commit
+REPORT.md
+FINDINGS-DETAIL.md
+NEEDS-VALIDATION.md
+run-metadata.json
+coverage-ledger.json
+findings.json
+architecture.md
+candidates.json
+hardening.json
+results/
+agents/
+scratch/
+artifacts/
+prompt-*.txt
+critic-*.json
+hunter-*.json
+verifier-*.json
+run-*/
+security-audit*/

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Privacy gate: scans the working tree before every commit. Requires `git config core.hooksPath .githooks`.
+cd "$(git rev-parse --show-toplevel)" || exit 1
+exec node scripts/privacy-check.cjs

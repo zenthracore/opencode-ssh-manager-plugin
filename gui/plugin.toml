@@ -1,0 +1,13 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "ssh-manager"
+name = "SSH Manager"
+version = "0.7.0"
+contract = "1.22"
+description = "SSH host manager for OpenCode Desktop with sessions in the terminal dock"
+capabilities = ["terminal", "secrets", "process", "workspace-write"]
+authors = ["zenthracore"]
+homepage = "https://github.com/zenthracore/opencode-ssh-manager-plugin"
+license = "Apache-2.0"
+
+[[stores]]
+name = "hosts"
