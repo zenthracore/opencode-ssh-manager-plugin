@@ -276,7 +276,7 @@ The plugin runs directly from source; there is no compile or bundle step.
 
 ```bash
 npm install            # dev dependencies: TypeScript and OpenCode plugin type package
-npm test               # node --test test/
+npm test               # node --test "test/*.test.cjs"
 npm run typecheck      # tsc -p gui/tsconfig.json (contract type check)
 npm run check:privacy  # scan working tree for real-looking hosts/secrets/backups
 ```

@@ -28,7 +28,7 @@
   "scripts": {
     "typecheck": "tsc -p gui/tsconfig.json",
     "check:privacy": "node scripts/privacy-check.cjs",
-    "test": "node --test test/"
+    "test": "node --test \"test/*.test.cjs\""
   },
   "devDependencies": {
     "@opencode/plugin": "2.6.4",
