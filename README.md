@@ -2,6 +2,12 @@
   <img src="assets/zenthracore-mark-dark-512.png" alt="ZenthraCore" width="128">
 </p>
 
+<p align="center">
+  <a href="https://github.com/zenthracore/opencode-ssh-manager-plugin/releases"><img src="https://img.shields.io/github/v/release/zenthracore/opencode-ssh-manager-plugin" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/zenthracore/opencode-ssh-manager-plugin" alt="License"></a>
+  <a href="https://opencode.ai/docs/plugins/"><img src="https://img.shields.io/badge/OpenCode%20Desktop-2.6.4%2B-blue" alt="OpenCode Desktop 2.6.4+"></a>
+</p>
+
 # OpenCode SSH Manager
 
 A native SSH host manager for **OpenCode Desktop 2.6.4+**, built as a Psychoscript plugin for the OpenCode Rune plugin API (contract `1.22`). It brings the classic SSH Manager sidebar to OpenCode: save hosts and groups, connect with a click, keep credentials in the OS keychain or a master-password vault, and run the interactive shell in OpenCode's own terminal dock.

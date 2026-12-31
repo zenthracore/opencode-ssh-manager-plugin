@@ -19,10 +19,12 @@
 # Plugin source and docs (whitelist).
 !/.gitignore
 !/.githooks/
+!/.github/
 !/assets/
 !/gui/
 !/scripts/
 !/test/
+!/CHANGELOG.md
 !/LICENSE
 !/package.json
 !/package-lock.json
