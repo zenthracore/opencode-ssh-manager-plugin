@@ -139,6 +139,24 @@ The interface follows the language selected in OpenCode through the `I18n` servi
 
 ## Installation
 
+### From npm (published package)
+
+Install the package globally with the OpenCode CLI:
+
+```bash
+opencode plugin add opencode-ssh-manager
+```
+
+Or add it to `plugins` in your global `~/.config/opencode/opencode.json(c)`:
+
+```jsonc
+{
+  "plugins": ["opencode-ssh-manager"]
+}
+```
+
+Then fully quit OpenCode (`⌘Q`) and reopen it. On first launch OpenCode asks whether to enable the plugin and lists its requested capabilities (approve all four as described below). OpenCode Desktop 2.6.4+ is required for the GUI part.
+
 ### From source (local plugin)
 
 1. Clone or copy this folder somewhere stable, for example `~/plugins/opencode-ssh-manager`. The folder contains `package.json`, `gui/plugin.toml`, and the plugin sources.

@@ -15,7 +15,15 @@
     "./gui-experimental": "./gui/plugin.toml"
   },
   "files": [
-    "gui"
+    "gui",
+    "assets"
+  ],
+  "keywords": [
+    "opencode-plugin",
+    "opencode",
+    "ssh",
+    "ssh-manager",
+    "desktop"
   ],
   "scripts": {
     "typecheck": "tsc -p gui/tsconfig.json",
